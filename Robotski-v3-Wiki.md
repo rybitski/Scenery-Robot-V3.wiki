@@ -1,5 +1,3 @@
-# Robotski v3 Wiki
-
 Thank you for choosing to use the Robotski system. This wiki will help you set up your system as quickly as possible, answer (most) of your questions, and give you a little bit of development history.
 
 All information here is provided without any warranty or guarantee. Use at your own risk! All we ask is that you help further the development of theater robots as a collective.
