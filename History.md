@@ -1,5 +1,3 @@
-## History
-(chris)
 ### Development of Version 3
 A few factors led to the overhaul of the scenery robot that ended up becoming v3. The Intel Edison chip that was being used became obsolete, thus developing on it was not ideal. Additionally, the current software was unfit for a cue based system, the end goal of the project. Finally, the working group decided that an "Internet of Things" approach was best. Therefore, some major decisions were made, ie switching to an Arduino YUN and to rebuild the entire control interface, along with altering the communications framework. For a simple overview of how this system works, just look at this image below!
 
