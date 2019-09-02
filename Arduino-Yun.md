@@ -1,3 +1,4 @@
+![](http://rybitski.com/wp-content/uploads/2019/09/DSC_0801.NEF_.jpg)
 
 ### Introduction
 
