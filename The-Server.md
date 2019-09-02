@@ -1,4 +1,4 @@
-
+![](http://rybitski.com/wp-content/uploads/2019/09/DATA-FLOW.jpg)
 
 ### Introduction
 The next step is to set up the server. The server used here is called Express.js and, Express is a minimal and flexible Node.js web application framework that provides a robust set of features for web and mobile applications. For more explanations on exactly what node is, refer to the Control Interface portion.
