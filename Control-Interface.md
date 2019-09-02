@@ -1,3 +1,5 @@
+![](http://rybitski.com/wp-content/uploads/2019/09/GUI.png)
+
 Finally, you're at the GUI portion! 
 
 ### Introduction
